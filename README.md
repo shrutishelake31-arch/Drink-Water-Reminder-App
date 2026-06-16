@@ -1,28 +1,67 @@
-# Drink Water Reminder App 💧
+# 💧 Drink Water Reminder App
 
-A simple Python application that reminds users to drink water at regular intervals using desktop notifications.
+A simple Python application that reminds users to drink water at regular intervals. This project helps users stay hydrated by displaying reminder messages after a specified time interval.
 
-## Features
+## 🚀 Features
 
-* Water reminder notifications
+* Regular water drinking reminders
 * Easy to use
-* Helps maintain hydration
+* Beginner-friendly Python project
+* Runs directly from the terminal
 
-## Technologies Used
+## 🛠️ Technologies Used
 
-* Python
-* VS Code
+* Python 3
 
-## How to Run
+## 📂 Project Structure
 
-1. Open the project in VS Code.
-2. Open the terminal.
-3. Run:
-
-```bash
-python "drink water reminder app.py"
+```text
+Drink-Water-Reminder-App/
+│
+├── water_reminder.py
+└── README.md
 ```
 
-## Author
+## ▶️ How to Run
 
-Shruti Shelake
+1. Install Python 3 on your system.
+2. Download or clone the project.
+3. Open a terminal in the project folder.
+4. Run the program:
+
+```bash
+python water_reminder.py
+```
+
+## 📋 Example Output
+
+```text
+💧 Time to drink water!
+Stay hydrated and stay healthy.
+```
+
+## 🎯 Purpose
+
+This project was created to practice Python programming concepts such as:
+
+* Loops
+* Time module
+* User notifications
+* Basic automation
+
+## 🔮 Future Improvements
+
+* Desktop notifications
+* Custom reminder intervals
+* Sound alerts
+* Daily water intake tracking
+* GUI version using Tkinter
+
+## 👩‍💻 Author
+
+Shruti
+
+## 📄 License
+
+This project is for educational purposes only.
+
